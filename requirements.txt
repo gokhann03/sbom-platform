@@ -1,0 +1,6 @@
+streamlit
+requests
+pyvis
+fpdf2
+pandas
+pytest

@@ -1,0 +1,7 @@
+# Ornek Python Web Projesi Bagimliliklari
+flask==0.12.2
+requests==2.19.1
+urllib3==1.24.1
+jinja2==2.10
+pyyaml==5.1
+click==8.1.7
